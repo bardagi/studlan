@@ -52,7 +52,7 @@ mccabe==0.6.1             # via flake8
 olefile==0.46
 pbr==5.4.3                # via stevedore
 pep8-naming==0.8.2
-pillow==6.2.0             # via reportlab
+pillow==10.3.0             # via reportlab
 psycopg2-binary==2.8.3
 pychal==1.8.1
 pycodestyle==2.5.0        # via flake8, flake8-bandit, flake8-debugger, flake8-import-order, flake8-print, flake8-todo
