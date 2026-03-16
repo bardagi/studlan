@@ -58,7 +58,7 @@ pychal==1.8.1
 pycodestyle==2.5.0        # via flake8, flake8-bandit, flake8-debugger, flake8-import-order, flake8-print, flake8-todo
 pycparser==2.19           # via cffi
 pyflakes==2.1.1           # via flake8
-pyopenssl==19.0.0         # via requests
+pyopenssl==26.0.0         # via requests
 pytz==2019.3              # via django, pychal, tzlocal
 pyyaml==5.1.2             # via bandit
 reportlab==3.5.28
