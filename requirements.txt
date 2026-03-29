@@ -15,7 +15,7 @@ certifi==2019.9.11        # via requests
 cffi==1.12.3              # via cryptography
 chardet==3.0.4            # via requests
 configparser==4.0.2       # via entrypoints, flake8
-cryptography==2.7         # via pyopenssl, requests
+cryptography==46.0.5         # via pyopenssl, requests
 django-mailgun==0.9.1
 django-markdown-deux==1.0.5
 django-postman==3.6.2
