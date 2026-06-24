@@ -43,7 +43,7 @@ flake8-todo==0.7
 flake8==3.7.8
 functools32==3.2.3.post2  # via flake8
 gitdb2==2.0.6             # via gitpython
-gitpython==2.1.14         # via bandit
+gitpython==3.1.50         # via bandit
 idna==2.8                 # via requests
 ipaddress==1.0.22         # via cryptography
 iso8601==0.1.12           # via pychal
